@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "WinFlowMD v0.1.0 首个正式版本发布。",
+  "pub_date": "2026-12-13T10:40:00.000Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://github.com/ChenYueC/FlowMD/releases/download/win-v0.1.0/WinFlowMD_0.1.0_x64-setup.exe"
+    }
+  }
+}
