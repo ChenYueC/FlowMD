@@ -5,7 +5,7 @@
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRR0lvK0xVSHc2K05jYzhMM1lMcE4vNW1WOVo5cVovU0VDSVNNcXJxZFYzY3o5OEFKeUhFMDRZRTlLUGtvOFRxbWJ2R28yRmtXTEFDN2VzNlNOc0NMZWM5UDZaSjlORFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExMTI5CWZpbGU6TWFjRmxvd01ELmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMApmT1YrcmkraVIvazNQSEEwUW4vMldEUU1QZEdINlNuY1FDODg3WXNXUWxTZCtBZ3V0Q1lmR0lvU1ZRd3o1UzV5R25GOVBwWXNIZnNtK1BxRTk4aGlBZz09Cg==",
-      "url": "https://github.com/ChenYueC/MacFlowMD/releases/download/v0.1.0/MacFlowMD.app.tar.gz"
+      "url": "https://github.com/ChenYueC/FlowMD/releases/download/v0.1.0/MacFlowMD.app.tar.gz"
     }
   }
 }
