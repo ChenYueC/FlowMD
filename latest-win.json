@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
-  "notes": "WinFlowMD v0.1.0：支持无边框单栏融合窗口、多标签预览/编辑/源码三态视图（源码默认自动换行）、右下角返回顶部按钮、网络图片加载、以及应用内签名自动更新。",
-  "pub_date": "2026-12-13T11:15:40.214Z",
+  "version": "0.1.1",
+  "notes": "WinFlowMD v0.1.1：窄窗口下标题栏右侧工具区自动折叠为紧凑胶囊（悬浮/点击向下展开视图模式、打开文件与外观切换），大幅释放标签页显示空间。",
+  "pub_date": "2026-12-14T11:55:06.502Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRR0lvK0xVSHc2K0Y3cHkzYXIvSkdaeGFRZEZkMGQ5OXgwbDAvNXkraDV1QWltR3lJaWU4cGJIRitPU3N5b2diaHlzeTdxaXc5K1QzekNlUzZXZzVMdWlQVmlQMFdNL0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU5NDYyCWZpbGU6V2luRmxvd01EXzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMAozU3dqMU4rOFpNbWlqOStmYno1VkRlMmZHQjhnRC9UZ3Q2U3B3dktEL0ljY3FvbGRIVE9LNkx4aXhYVEhvTWJwSWdzalVvMlc1Z0hESk1ua3lTaExCZz09Cg==",
-      "url": "https://github.com/ChenYueC/FlowMD/releases/download/v0.1.0/WinFlowMD_0.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRR0lvK0xVSHc2K0Npb1lUVnhXVUdXWTVIMjdBQXdWSTBvOGhWcnlBaGJLYU5JN08zaVZlQlJrNnFYQWtQbExqcW9kL09CMWlvemYwUGQxWXNhN0lXSndoOGNoWmJUNXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ5MTAyCWZpbGU6V2luRmxvd01EXzAuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMQp6L056UmlNVjcwVXQ1Q2xVWVFPRnRZaERxWWNETmkxVEZWR0R0eDNLZFJxYW0veldoRzZ1VGxLTFI4R1c4Z3Y2MmVkWkdvanhVMmd5S3FzMlNYd3ZBdz09Cg==",
+      "url": "https://github.com/ChenYueC/FlowMD/releases/download/v0.1.1/WinFlowMD_0.1.1_x64-setup.exe"
     }
   }
 }

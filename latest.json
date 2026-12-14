@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
-  "notes": "MacFlowMD v0.1.0：支持多标签预览/编辑/源码三态视图（源码默认自动换行）、右下角返回顶部按钮、本地图片加载与 ./assets/ 自动落盘、双击大图预览与 ⌘C 复制图像、以及应用内签名自动更新。",
-  "pub_date": "2026-12-13T11:15:40.214Z",
+  "version": "0.1.1",
+  "notes": "MacFlowMD v0.1.1：窄窗口下标题栏右侧工具区自动折叠为紧凑胶囊（悬浮/点击向下展开视图模式、打开文件与外观切换），大幅释放标签页显示空间。",
+  "pub_date": "2026-12-14T11:55:06.502Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRR0lvK0xVSHc2K0dwMnM5eE85Yk4rZlZDTDhTckdscDNlZzJUU1ZXNVN3RmxueE8rZlFjR2hZYjVBZzBCUXFqeHdzK2Vwd2J2MzBYa3dwWG9jY1owZXAyT0pxWHB2NUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYwNTIyCWZpbGU6TWFjRmxvd01ELmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMAo3Z3pPbXdweTRWcDZZN3BzWi9Jd1ViZ1dXdjdlWkJjYk9pVWt5cnpmOHdYMml0M2ZqYkVPNVl2UHZuMC9ydS9hU1o5VTRya3JVeHJha242N3o5WTZCQT09Cg==",
-      "url": "https://github.com/ChenYueC/FlowMD/releases/download/v0.1.0/MacFlowMD.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRR0lvK0xVSHc2K05MVGhoU3pWWFFWNitSWittR1ZYRkx5SEVBNDFkSlRpZ2YveUtWbXZEcWhURmdtTU9TMFN0d3VIRnNaTU82TXBBTEw5MWxTcHZyaHVhQkVvOWN5eGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ4NjAwCWZpbGU6TWFjRmxvd01ELmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMQprdklyY1l6TzNLWGxJdGRHSklFS3BVclhoS0JNK2d4UWlWT1N4V1hxMjd4U2dkSUlJS3IveWFpNUQ3QmIrd2lvN0ZybjVNZ25Dck9kNWZhdlhmdi9Edz09Cg==",
+      "url": "https://github.com/ChenYueC/FlowMD/releases/download/v0.1.1/MacFlowMD.app.tar.gz"
     }
   }
 }
