@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
-  "notes": "WinFlowMD v0.1.1：窄窗口下标题栏右侧工具区自动折叠为紧凑胶囊（悬浮/点击向下展开视图模式、打开文件与外观切换），大幅释放标签页显示空间。",
-  "pub_date": "2026-12-14T11:55:06.502Z",
+  "version": "0.1.2",
+  "notes": "WinFlowMD v0.1.2：优化双击文件冷启动直接进入正文（消除先闪主页并并发注册监听提速）、预览与编辑模式正文宽度放宽至 980px、并提亮深色模式下的 Xcode Dark 代码语法高亮（关键字加粗、常量斜体及装饰器/shebang 修正）。",
+  "pub_date": "2026-12-15T11:50:36.726Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRR0lvK0xVSHc2K0Npb1lUVnhXVUdXWTVIMjdBQXdWSTBvOGhWcnlBaGJLYU5JN08zaVZlQlJrNnFYQWtQbExqcW9kL09CMWlvemYwUGQxWXNhN0lXSndoOGNoWmJUNXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ5MTAyCWZpbGU6V2luRmxvd01EXzAuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMQp6L056UmlNVjcwVXQ1Q2xVWVFPRnRZaERxWWNETmkxVEZWR0R0eDNLZFJxYW0veldoRzZ1VGxLTFI4R1c4Z3Y2MmVkWkdvanhVMmd5S3FzMlNYd3ZBdz09Cg==",
-      "url": "https://github.com/ChenYueC/FlowMD/releases/download/v0.1.1/WinFlowMD_0.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRR0lvK0xVSHc2K0lmR2RrK1BRRjZpSzdRZkp6ZnhFYjR4aXBibDE1VS9FNDlxemppNjRqR0dkS2NMK2JnaDVjQXd0VGNHNDYwZGlpdHB2Vlp4MUxsV0lJUkMwOHh2a3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM1Mzg1CWZpbGU6V2luRmxvd01EXzAuMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMgpJaktjZEJ6MlhBajY0akc5czQyakxkcHFvUzgraXBsR1NoaUhEV1FtK1JJaUI5Ty9BQllRZ2l1ZWlzMHFzYkdsN3NFV3QxYTh4eTFRS3RWMzJTb2ZDdz09Cg==",
+      "url": "https://github.com/ChenYueC/FlowMD/releases/download/v0.1.2/WinFlowMD_0.1.2_x64-setup.exe"
     }
   }
 }

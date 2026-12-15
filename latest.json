@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
-  "notes": "MacFlowMD v0.1.1：窄窗口下标题栏右侧工具区自动折叠为紧凑胶囊（悬浮/点击向下展开视图模式、打开文件与外观切换），大幅释放标签页显示空间。",
-  "pub_date": "2026-12-14T11:55:06.502Z",
+  "version": "0.1.2",
+  "notes": "MacFlowMD v0.1.2：优化双击文件冷启动直接进入正文（消除先闪主页）、预览与编辑模式正文宽度放宽至 980px、并提亮深色模式下的 Xcode Dark 代码语法高亮（关键字加粗、常量斜体及装饰器/shebang 修正）。",
+  "pub_date": "2026-12-15T11:50:36.726Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRR0lvK0xVSHc2K05MVGhoU3pWWFFWNitSWittR1ZYRkx5SEVBNDFkSlRpZ2YveUtWbXZEcWhURmdtTU9TMFN0d3VIRnNaTU82TXBBTEw5MWxTcHZyaHVhQkVvOWN5eGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ4NjAwCWZpbGU6TWFjRmxvd01ELmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMQprdklyY1l6TzNLWGxJdGRHSklFS3BVclhoS0JNK2d4UWlWT1N4V1hxMjd4U2dkSUlJS3IveWFpNUQ3QmIrd2lvN0ZybjVNZ25Dck9kNWZhdlhmdi9Edz09Cg==",
-      "url": "https://github.com/ChenYueC/FlowMD/releases/download/v0.1.1/MacFlowMD.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRR0lvK0xVSHc2K0I1dnlOR2Z6SXYyYlBSUmg0bE5pVTl6R1ZxbUJsekQ0NStVS3VBaXJqaWpTOU9UdGEwNHNIaE9sR1d4NXpNK09IZFRWRHdNZGRHOU9jZHBtZStkSmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM1MDc2CWZpbGU6TWFjRmxvd01ELmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMgpuQXFwbHM0VDhZVmU0THQ1YzZWRkFLQ0VjamhCOW1sTzdRS2FTdFZTKzUvTUlFM200bnd4bHJMMGVleEc3cWE4STBGTndDMEV3elpFMTNCZlFENFhCQT09Cg==",
+      "url": "https://github.com/ChenYueC/FlowMD/releases/download/v0.1.2/MacFlowMD.app.tar.gz"
     }
   }
 }
